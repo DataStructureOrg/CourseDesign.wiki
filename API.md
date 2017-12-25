@@ -20,7 +20,7 @@
 
 <br />
 
-## !生成病人 int CreatePatien
+## 生成病人 int CreatePatien
 
 在指定位置生成病人，添加到病人记录，待处理病人中。
 
